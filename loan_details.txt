@@ -1,0 +1,5 @@
+Loan Management System
+Customer Name: Ravi Kumar
+Loan Type: Home Loan
+Loan Amount: Rs. 1000000
+Loan Tenure: 120 months
